@@ -26,7 +26,6 @@ jobs:
           rm -f README.md urieperoramon-4puertas.zip
           rsync -a --exclude='.git/' --exclude='.github/' --exclude='__MACOSX/' "$SRC"/ ./
           rm -rf __MACOSX
-          find . -path ./.git -prune -o -name '.DS_Store' -type f -print -delete
           test -f index.html
           ls -la
           git config user.name "github-actions[bot]"
